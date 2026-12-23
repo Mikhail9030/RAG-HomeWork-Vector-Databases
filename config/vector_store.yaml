@@ -1,7 +1,7 @@
 provider: qdrant
 
 # Входной файл с готовыми embeddings
-embeddings_path: data/embeddings/embeddings.sample.jsonl
+embeddings_path: data/embeddings/embeddings.jsonl
 
 # Подключение к Qdrant: local | memory | server
 connection:
@@ -13,7 +13,7 @@ connection:
 # Параметры индекса / коллекции
 collection:
   name: rag_chunks
-  vector_size: 1536
+  vector_size: 768
   distance_metric: cosine   # cosine | dot | euclid | manhattan
   recreate_collection: true
   batch_size: 128

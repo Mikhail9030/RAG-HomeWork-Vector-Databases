@@ -1,11 +1,11 @@
 {
-  "run_id": "vs_20261223_161241_719940dd",
-  "timestamp_utc": "2026-12-23T16:12:41.080129+00:00",
-  "duration_seconds": 0.081,
+  "run_id": "vs_20261223_165047_8043b807",
+  "timestamp_utc": "2026-12-23T16:50:47.821302+00:00",
+  "duration_seconds": 0.064,
   "config_path": "config\\vector_store.yaml",
   "config": {
     "provider": "qdrant",
-    "embeddings_path": "data/embeddings/embeddings.sample.jsonl",
+    "embeddings_path": "data/embeddings/embeddings.jsonl",
     "connection": {
       "mode": "local",
       "storage_path": "data/qdrant_storage",
@@ -14,7 +14,7 @@
     },
     "collection": {
       "name": "rag_chunks",
-      "vector_size": 1536,
+      "vector_size": 768,
       "distance_metric": "cosine",
       "recreate_collection": true,
       "batch_size": 128
@@ -46,8 +46,8 @@
   "collection_name": "rag_chunks",
   "collection_action": "created",
   "distance_metric": "cosine",
-  "vector_size": 1536,
-  "embeddings_path": "data\\embeddings\\embeddings.sample.jsonl",
+  "vector_size": 768,
+  "embeddings_path": "data\\embeddings\\embeddings.jsonl",
   "input_embeddings_count": 4,
   "uploaded_records_count": 4,
   "indexed_points_count": 4,
