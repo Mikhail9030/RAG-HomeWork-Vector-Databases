@@ -1,0 +1,69 @@
+{
+  "run_id": "vs_20261223_161241_719940dd",
+  "timestamp_utc": "2026-12-23T16:12:41.080129+00:00",
+  "duration_seconds": 0.081,
+  "config_path": "config\\vector_store.yaml",
+  "config": {
+    "provider": "qdrant",
+    "embeddings_path": "data/embeddings/embeddings.sample.jsonl",
+    "connection": {
+      "mode": "local",
+      "storage_path": "data/qdrant_storage",
+      "url": null,
+      "api_key_env": "QDRANT_API_KEY"
+    },
+    "collection": {
+      "name": "rag_chunks",
+      "vector_size": 1536,
+      "distance_metric": "cosine",
+      "recreate_collection": true,
+      "batch_size": 128
+    },
+    "artifacts": {
+      "output_dir": "data/vector_store",
+      "validation_path": "data/vector_store/validation.json",
+      "search_results_path": "data/vector_store/search_results.json",
+      "manifest_path": "data/vector_store/manifest.json"
+    },
+    "validation": {
+      "check_all_points": true,
+      "sample_size": 100,
+      "min_expected_records": 1
+    },
+    "test_search": {
+      "num_queries": 3,
+      "query_chunk_ids": [],
+      "top_k": 5,
+      "exclude_self": false,
+      "min_self_cosine_score": 0.99,
+      "max_self_distance": 0.001,
+      "min_neighbor_cosine_score": 0.25
+    }
+  },
+  "vector_store": "qdrant",
+  "connection_mode": "local",
+  "storage_path": "data\\qdrant_storage",
+  "collection_name": "rag_chunks",
+  "collection_action": "created",
+  "distance_metric": "cosine",
+  "vector_size": 1536,
+  "embeddings_path": "data\\embeddings\\embeddings.sample.jsonl",
+  "input_embeddings_count": 4,
+  "uploaded_records_count": 4,
+  "indexed_points_count": 4,
+  "basic_checks": {
+    "validation_status": "passed",
+    "counts_match": true,
+    "dimensions_match": true,
+    "distance_metric_match": true,
+    "payload_valid": true,
+    "vectors_valid": true,
+    "search_smoke_ok": true,
+    "test_queries_relevant": true
+  },
+  "artifacts": {
+    "validation_path": "data\\vector_store\\validation.json",
+    "search_results_path": "data\\vector_store\\search_results.json",
+    "manifest_path": "data\\vector_store\\manifest.json"
+  }
+}

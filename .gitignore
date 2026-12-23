@@ -1,0 +1,36 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш и сборочные артефакты Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Настройки IDE (PyCharm / VS Code)
+.idea/
+.vscode/
+
+# Переменные окружения и секреты (например, QDRANT_API_KEY)
+.env
+.env.*
+!.env.example
+
+# Локальное хранилище Qdrant (пересоздаётся запуском пайплайна)
+data/qdrant_storage/
+
+# Системный мусор Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Логи и временные файлы
+*.log
+*.tmp

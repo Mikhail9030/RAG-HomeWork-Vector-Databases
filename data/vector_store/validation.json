@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "collection_name": "rag_chunks",
+  "input_embeddings_count": 4,
+  "indexed_points_count": 4,
+  "counts_match": true,
+  "vector_dimension_expected": 1536,
+  "vector_dimension_collection": 1536,
+  "vector_dimensions_match": true,
+  "distance_metric_expected": "Cosine",
+  "distance_metric_collection": "Cosine",
+  "distance_metric_match": true,
+  "checked_points_count": 4,
+  "check_mode": "all",
+  "payload_checks": {
+    "payload_valid": true,
+    "missing_payload": 0,
+    "missing_text": 0,
+    "missing_chunk_id": 0,
+    "missing_document_id": 0,
+    "missing_metadata_fields": 0
+  },
+  "vectors_valid": true,
+  "invalid_vectors": 0,
+  "search_smoke_test": {
+    "ok": true,
+    "error": null
+  },
+  "errors": []
+}

@@ -1,0 +1,237 @@
+{
+  "collection_name": "rag_chunks",
+  "distance_metric": "Cosine",
+  "search_mode": "existing_embedding_lookup",
+  "queries_count": 3,
+  "all_queries_relevant": true,
+  "queries": [
+    {
+      "test_chunk_id": "chunk_001",
+      "test_point_id": "404e56c5-120f-5e41-89a5-2ab8a12cc454",
+      "query_text": "Срок возврата товара составляет 14 дней с момента покупки.",
+      "query_document_id": "doc_001",
+      "top_k": 5,
+      "exclude_self": false,
+      "results": [
+        {
+          "rank": 1,
+          "point_id": "404e56c5-120f-5e41-89a5-2ab8a12cc454",
+          "chunk_id": "chunk_001",
+          "score": 1.0,
+          "text": "Срок возврата товара составляет 14 дней с момента покупки.",
+          "metadata": {
+            "id": "chunk_001",
+            "document_id": "doc_001",
+            "source": "data/raw/doc_001.txt",
+            "section": "FAQ",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_001"
+          }
+        },
+        {
+          "rank": 2,
+          "point_id": "4a503154-f420-5e01-99ce-82dc62c8a9e7",
+          "chunk_id": "chunk_002",
+          "score": 0.442981,
+          "text": "Для оформления возврата сохраните чек и упаковку товара.",
+          "metadata": {
+            "id": "chunk_002",
+            "document_id": "doc_001",
+            "source": "data/raw/doc_001.txt",
+            "section": "FAQ",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_002"
+          }
+        },
+        {
+          "rank": 3,
+          "point_id": "416a95fb-fd0b-553b-baad-013f80890750",
+          "chunk_id": "chunk_004",
+          "score": 0.003475,
+          "text": "Стоимость доставки рассчитывается автоматически в корзине.",
+          "metadata": {
+            "id": "chunk_004",
+            "document_id": "doc_002",
+            "source": "data/raw/doc_002.txt",
+            "section": "Delivery",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_004"
+          }
+        },
+        {
+          "rank": 4,
+          "point_id": "cffacb12-e28a-55f2-b791-9680e92170f3",
+          "chunk_id": "chunk_003",
+          "score": 0.003475,
+          "text": "Курьерская доставка по городу занимает 1-2 рабочих дня.",
+          "metadata": {
+            "id": "chunk_003",
+            "document_id": "doc_002",
+            "source": "data/raw/doc_002.txt",
+            "section": "Delivery",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_003"
+          }
+        }
+      ],
+      "looks_relevant": true,
+      "relevance_assessment": "Релевантно: top-1 точно совпал с тестовым чанком 'chunk_001' (score=1.0000). Второй результат ('chunk_002', score=0.4430) из того же документа."
+    },
+    {
+      "test_chunk_id": "chunk_003",
+      "test_point_id": "cffacb12-e28a-55f2-b791-9680e92170f3",
+      "query_text": "Курьерская доставка по городу занимает 1-2 рабочих дня.",
+      "query_document_id": "doc_002",
+      "top_k": 5,
+      "exclude_self": false,
+      "results": [
+        {
+          "rank": 1,
+          "point_id": "cffacb12-e28a-55f2-b791-9680e92170f3",
+          "chunk_id": "chunk_003",
+          "score": 1.0,
+          "text": "Курьерская доставка по городу занимает 1-2 рабочих дня.",
+          "metadata": {
+            "id": "chunk_003",
+            "document_id": "doc_002",
+            "source": "data/raw/doc_002.txt",
+            "section": "Delivery",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_003"
+          }
+        },
+        {
+          "rank": 2,
+          "point_id": "416a95fb-fd0b-553b-baad-013f80890750",
+          "chunk_id": "chunk_004",
+          "score": 0.44298,
+          "text": "Стоимость доставки рассчитывается автоматически в корзине.",
+          "metadata": {
+            "id": "chunk_004",
+            "document_id": "doc_002",
+            "source": "data/raw/doc_002.txt",
+            "section": "Delivery",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_004"
+          }
+        },
+        {
+          "rank": 3,
+          "point_id": "404e56c5-120f-5e41-89a5-2ab8a12cc454",
+          "chunk_id": "chunk_001",
+          "score": 0.003475,
+          "text": "Срок возврата товара составляет 14 дней с момента покупки.",
+          "metadata": {
+            "id": "chunk_001",
+            "document_id": "doc_001",
+            "source": "data/raw/doc_001.txt",
+            "section": "FAQ",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_001"
+          }
+        },
+        {
+          "rank": 4,
+          "point_id": "4a503154-f420-5e01-99ce-82dc62c8a9e7",
+          "chunk_id": "chunk_002",
+          "score": 0.003475,
+          "text": "Для оформления возврата сохраните чек и упаковку товара.",
+          "metadata": {
+            "id": "chunk_002",
+            "document_id": "doc_001",
+            "source": "data/raw/doc_001.txt",
+            "section": "FAQ",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_002"
+          }
+        }
+      ],
+      "looks_relevant": true,
+      "relevance_assessment": "Релевантно: top-1 точно совпал с тестовым чанком 'chunk_003' (score=1.0000). Второй результат ('chunk_004', score=0.4430) из того же документа."
+    },
+    {
+      "test_chunk_id": "chunk_004",
+      "test_point_id": "416a95fb-fd0b-553b-baad-013f80890750",
+      "query_text": "Стоимость доставки рассчитывается автоматически в корзине.",
+      "query_document_id": "doc_002",
+      "top_k": 5,
+      "exclude_self": false,
+      "results": [
+        {
+          "rank": 1,
+          "point_id": "416a95fb-fd0b-553b-baad-013f80890750",
+          "chunk_id": "chunk_004",
+          "score": 1.0,
+          "text": "Стоимость доставки рассчитывается автоматически в корзине.",
+          "metadata": {
+            "id": "chunk_004",
+            "document_id": "doc_002",
+            "source": "data/raw/doc_002.txt",
+            "section": "Delivery",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_004"
+          }
+        },
+        {
+          "rank": 2,
+          "point_id": "cffacb12-e28a-55f2-b791-9680e92170f3",
+          "chunk_id": "chunk_003",
+          "score": 0.44298,
+          "text": "Курьерская доставка по городу занимает 1-2 рабочих дня.",
+          "metadata": {
+            "id": "chunk_003",
+            "document_id": "doc_002",
+            "source": "data/raw/doc_002.txt",
+            "section": "Delivery",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_003"
+          }
+        },
+        {
+          "rank": 3,
+          "point_id": "404e56c5-120f-5e41-89a5-2ab8a12cc454",
+          "chunk_id": "chunk_001",
+          "score": 0.003475,
+          "text": "Срок возврата товара составляет 14 дней с момента покупки.",
+          "metadata": {
+            "id": "chunk_001",
+            "document_id": "doc_001",
+            "source": "data/raw/doc_001.txt",
+            "section": "FAQ",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_001"
+          }
+        },
+        {
+          "rank": 4,
+          "point_id": "4a503154-f420-5e01-99ce-82dc62c8a9e7",
+          "chunk_id": "chunk_002",
+          "score": 0.003475,
+          "text": "Для оформления возврата сохраните чек и упаковку товара.",
+          "metadata": {
+            "id": "chunk_002",
+            "document_id": "doc_001",
+            "source": "data/raw/doc_001.txt",
+            "section": "FAQ",
+            "embedding_model": "text-embedding-3-small",
+            "embedding_dimensions": 1536,
+            "chunk_id": "chunk_002"
+          }
+        }
+      ],
+      "looks_relevant": true,
+      "relevance_assessment": "Релевантно: top-1 точно совпал с тестовым чанком 'chunk_004' (score=1.0000). Второй результат ('chunk_003', score=0.4430) из того же документа."
+    }
+  ]
+}

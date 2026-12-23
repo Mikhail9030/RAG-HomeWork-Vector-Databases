@@ -1,0 +1,42 @@
+provider: qdrant
+
+# Входной файл с готовыми embeddings
+embeddings_path: data/embeddings/embeddings.sample.jsonl
+
+# Подключение к Qdrant: local | memory | server
+connection:
+  mode: local
+  storage_path: data/qdrant_storage
+  url: null                 # например, "http://localhost:6333" при mode: server
+  api_key_env: QDRANT_API_KEY
+
+# Параметры индекса / коллекции
+collection:
+  name: rag_chunks
+  vector_size: 1536
+  distance_metric: cosine   # cosine | dot | euclid | manhattan
+  recreate_collection: true
+  batch_size: 128
+
+# Пути к выходным артефактам
+artifacts:
+  output_dir: data/vector_store
+  validation_path: data/vector_store/validation.json
+  search_results_path: data/vector_store/search_results.json
+  manifest_path: data/vector_store/manifest.json
+
+# Параметры проверки индекса
+validation:
+  check_all_points: true    # если false — проверяется sample_size записей
+  sample_size: 100
+  min_expected_records: 1
+
+# Параметры тестового поиска (по существующим embeddings из файла)
+test_search:
+  num_queries: 3            # сколько равномерно выбранных чанков проверить
+  query_chunk_ids: []       # можно задать конкретные id чанков, например ["chunk_001"]
+  top_k: 5
+  exclude_self: false       # при false top-1 должен совпасть с исходным чанком
+  min_self_cosine_score: 0.99
+  max_self_distance: 0.001  # порог самосовпадения для euclid / manhattan
+  min_neighbor_cosine_score: 0.25
